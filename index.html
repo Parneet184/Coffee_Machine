@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Coffee Machine</title>
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>Hey Buddy! Choose Your Coffee</h1>
+        <p class="funny">Feeling sleepy or just coffee-curious? 😴</p>
+
+        <div class="coffee-options">
+            <label>
+                <input type="radio" name="drink" value="espresso">
+                Espresso
+            </label>
+            <label>
+                <input type="radio" name="drink" value="latte">
+                Latte
+            </label>
+            <label>
+                <input type="radio" name="drink" value="cappuccino">
+                Cappuccino
+            </label>
+        </div>
+
+        <hr class="divider">
+
+        <div class="coin-title">🪙 Feed me coins</div>
+
+        <div class="coin-inputs">
+            <input type="number" id="quarters" placeholder="Quarters">
+            <input type="number" id="dimes" placeholder="Dimes">
+            <input type="number" id="nickels" placeholder="Nickels">
+            <input type="number" id="pennies" placeholder="Pennies">
+        </div>
+
+        <button onclick="makeCoffee()">☕ Make My Coffee</button>
+
+        <p id="message" class="message"></p>
+        <div id="suggestion"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

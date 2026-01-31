@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(#a17324, #fef6e4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 20px;
+
+  width: 90%;
+  max-width: 600px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+h1 {
+  margin: 0;
+  text-align: center;
+}
+
+.funny {
+  text-align: center;
+  font-size: 18px;
+  color: #6b4f4f;
+}
+
+.coffee-options {
+  display: flex;
+  gap: 25px;
+  font-size: 18px;
+}
+
+.coin-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.coin-inputs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    width: 100%;
+}
+
+.coin-inputs input {
+    width: 100%;
+}
+
+button {
+  padding: 14px 28px;
+  background: #a83232;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #7b1f1f;
+}
+
+@media (max-width: 600px) {
+  .coffee-options {
+    flex-direction: column;
+  }
+
+  .coin-inputs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.success-page {
+    background: linear-gradient(#fff4e6, #a1691a);
+    min-height: 80vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.success-card {
+    background: white;
+    padding: 50px;
+    border-radius: 25px;
+
+    width: 90%;
+    max-width: 600px;
+
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.success-card h1 {
+    margin: 0;
+}
+
+.final-text {
+    font-size: 18px;
+    color: #5a3e2b;
+}
+
+.restart-btn {
+    margin-top: 10px;
+    padding: 12px 25px;
+    background: #6f4e37;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.restart-btn:hover {
+    background: #4b2e2e;
+}
+.divider {
+    border: none;
+    height: 2px;
+    width: 100%;
+    background-color: #cd7c13;
+    margin: 30px 0;
+    display: block;
+}
